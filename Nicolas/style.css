@@ -1,0 +1,76 @@
+/* Blog_JNPB.css */
+
+/* Estilos básicos del cuerpo y el contenedor */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+/* Estilo para el encabezado del blog */
+header {
+    background: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+}
+
+/* Estilo contenido principal */
+.main-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+}
+.placeholder {
+    border: 2px dashed #ccc;
+    padding: 20px;
+    margin-top: 20px;
+    background: #f9f9f9;
+}
+
+/* Estilos para los h1 y h3 */
+h3 {
+    color: #007BFF;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+/* Estilos  imágenes */
+img {
+    max-width: auto;
+    height: 700px;
+    display: block;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* Estilos para las listas */
+ul {
+    list-style-type: none; /* Elimina las viñetas */
+    padding: 0;
+}
+ul li {
+    margin-bottom: 10px;
+}
+
+/* Estilos para los enlaces */
+a {
+    color: #007BFF;
+    text-decoration: none; /* Elimina el subrayado */
+}
+a:hover {
+    text-decoration: underline; /* Muestra el subrayado al pasar el mouse */
+}

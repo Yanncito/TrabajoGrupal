@@ -1,0 +1,208 @@
+/* https://paletadecolores.org/ */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    /* el footer queda abajo */
+    background: #ede5f6;
+}
+
+header {
+    background: #f6a5b9;
+    color: #2e2e39;
+    text-align: center;
+    padding: 20px;
+    font-size: 25px;
+}
+
+nav {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: #00010d;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+#container {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    /* main 2 partes, aside 1 parte */
+    gap: 32px;
+    padding: 10px;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+main {
+    padding: 10px;
+    border-radius: 10px;
+    line-height: 1.5;
+}
+
+.presentacion-titulo {
+    font-size: 28px;
+    margin: 8px 0;
+}
+
+.presentacion-texto {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+aside {
+    background: #ffbeb8;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    align-self: start;
+}
+
+.social {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+aside img {
+    width: 70px;
+    margin: 8px;
+    transition: transform 0.2s;
+    /* Active una transicion animación corta */
+}
+
+h3 {
+    color: #2c160a;
+}
+
+aside img:hover {
+    transform: scale(1.5);
+    /* hace que se agranden los iconos cuando pasas el mouse */
+}
+
+footer {
+    background: #fac5ff;
+    color: black;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    border-top: 4px solid #2e2e39;
+    font-style: italic;
+    font-size: 25px;
+}
+
+/* CONFIG PAGINA DE DATOS  */
+
+#container-datos {
+    display: grid;
+    grid-template-columns: 1fr 220px;
+    gap: 24;
+    padding: 40px;
+    max-width: none;
+    margin: 10px 320px 20px 16px;
+    font-size: 20px;
+}
+
+.titulo-chico {
+    font-size: 35px;
+    margin: 0 0 6px;
+}
+
+.familia {
+    text-align: center;
+    margin: 8px 0 20px;
+}
+
+.familia img {
+    display: block;
+    margin: 0 auto 10px;
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    border-radius: 12px;
+    border: 2px solid #111;
+}
+
+.familia p {
+    margin: 0 auto;
+    max-width: 560px;
+}
+
+.familia-titulo {
+    text-align: center;
+    color: #f20058;
+    margin: 8px 0 10px
+}
+
+.mascotas-titulo{
+    text-align: center;
+    color: #f20058;
+    margin: 30px 0 30px;
+}
+
+.mascotas {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 48px;
+    ;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.mascotas li {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    column-gap: 35px;
+    align-items: flex-start;
+    text-align: center;
+    flex: 1 1 560px;
+    max-width: 640px;
+
+}
+
+.mascotas li img {
+    width: 180px;
+    height: auto;
+    margin:0 ;
+    border-radius: 12px;
+    border: 2px solid #111;
+}
+
+.mascotas li p {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.55;
+}
+
+
+
+
+
+
+
+
+
+
+/*margin = espacio afuera de la caja
+
+padding = espacio adentro de la caja
+
+border = borde de la caja  */
